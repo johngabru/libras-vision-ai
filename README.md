@@ -29,5 +29,3 @@ John Victor — desenvolvedor de sistemas (C# · .NET · React), contato por men
 
 MIT
 ```
-
-Topics sugeridos: `libras`, `computer-vision`, `deep-learning`, `python`, `accessibility`, `sign-language`
